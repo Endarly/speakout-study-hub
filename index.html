@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#7c3aed" />
-<title>Speakout Study Hub · B1+ Units 6–8 · V7</title>
+<title>Speakout Study Hub · B1+ Units 5–8 · V8</title>
 <style>
 :root{
   --bg:#f5f7fb;--panel:rgba(255,255,255,.78);--solid:#fff;--text:#142033;--muted:#687287;--line:rgba(20,32,51,.09);
@@ -88,7 +88,7 @@ button,input,.nav-btn,.mode-btn,.primary,.secondary,.soft-btn,.pill-btn,.eyebrow
 <body>
 <div class="app">
 <header class="topbar"><div class="topbar-inner">
-  <div class="brand"><div class="logo">S+</div><div><h1>Speakout Study Hub</h1><small>B1+ · Units 6–8</small></div></div>
+  <div class="brand"><div class="logo">S+</div><div><h1>Speakout Study Hub</h1><small>B1+ · Units 5–8</small></div></div>
   <div class="search"><span class="search-icon">⌕</span><input id="searchInput" placeholder="Search grammar, vocabulary or phrases…"/><span class="shortcut">/</span></div>
   <button class="icon-btn" id="randomBtn" title="Random practice">🎲</button>
   <button class="icon-btn" id="themeBtn" title="Theme">◐</button>
@@ -98,7 +98,8 @@ button,input,.nav-btn,.mode-btn,.primary,.secondary,.soft-btn,.pill-btn,.eyebrow
   <aside class="sidebar">
     <div class="panel side-card">
       <p class="side-title">Learning path</p>
-      <button class="nav-btn active" data-unit="6"><b>Unit 6 · Places</b><span>so/such · used to · transport</span></button>
+      <button class="nav-btn active" data-unit="5"><b>Unit 5 · Consumer</b><span>purpose · comparisons · products</span></button>
+      <button class="nav-btn" data-unit="6"><b>Unit 6 · Places</b><span>so/such · used to · transport</span></button>
       <button class="nav-btn" data-unit="7"><b>Unit 7 · Connect</b><span>reported speech · passive · conversation</span></button>
       <button class="nav-btn" data-unit="8"><b>Unit 8 · Wisdom</b><span>regrets · would · presentations</span></button>
     </div>
@@ -133,6 +134,12 @@ button,input,.nav-btn,.mode-btn,.primary,.secondary,.soft-btn,.pill-btn,.eyebrow
 </div>
 <script>
 const DATA={
+5:{title:'Unit 5 · Consumer',subtitle:'Complaints, smart shopping, product comparisons and services',accent:'#ef8b45',lessons:[
+{code:'5A',icon:'🛎️',title:'The customer is always right?',topic:'CLAUSES OF PURPOSE',summary:'Explain why you do something using infinitive and that-clauses.',formulas:['to + infinitive','in order to + infinitive','so as to + infinitive','so that + subject + verb','in order that + subject + verb','in order not to / so as not to + infinitive'],examples:['I called to make a complaint.','I checked the receipt in order to confirm the date.','The company changed the process so as to reduce delays.','I wrote everything down so that I could explain the problem clearly.','I sent you the details so that you could make a decision.','He set an alarm in order not to oversleep.','We checked the order carefully so that we didn’t make a mistake.'],tips:['Use to / in order to / so as to when the subject doing the action and the purpose is the same.','If the subjects are different, use so that or in order that.','For negatives: in order not to / so as not to; with so that, use a normal negative verb.'],mistakes:['✗ I sent you the details to you could decide. → ✓ I sent you the details so that you could decide.','✗ in order to not forget → ✓ in order not to forget','✗ so as to not waste time → ✓ so as not to waste time'],vocab:['aggressive','calm','confident','direct','patient','pleasant','sensible','shy','keep your cool','lose your temper']},
+{code:'5B',icon:'🛍️',title:'Too good to be true',topic:'COMPARATIVE & SUPERLATIVE STRUCTURES',summary:'Compare products, prices and changes with more precise comparative language.',formulas:['comparative: -er / more + adjective','not as + adjective/adverb + as','a bit / slightly / much / a lot + comparative','superlative: the -est / the most / the least','by far + superlative','more and more / -er and -er','comparative + than ever','the + comparative…, the + comparative…','one of / some of / among + superlative'],examples:['This option is slightly cheaper than the other one.','The large coffee is much better value.','This is the least expensive model.','It is by far the most practical option.','Online shopping is getting more and more popular.','The internet is faster than ever.','The more carefully I compare prices, the better my decision is.','This is one of the best products I’ve bought.'],tips:['Use a bit/slightly for a small difference and much/a lot/far for a big difference.','Use the + comparative…, the + comparative… for parallel change.','Use one of + superlative + plural noun: one of the best products.'],mistakes:['✗ more cheaper → ✓ cheaper','✗ one of the best product → ✓ one of the best products','✗ the more you practise, you get better → ✓ the more you practise, the better you get'],vocab:['bargain hunter','good deal','brand loyalty','limited availability','consumer','make a purchase','on offer','quality','influence','worth','bargain','charge','discount','donation','fare','fee','loss','refund','profit','receipt']},
+{code:'5C',icon:'🔎',title:'Which should I buy?',topic:'SUMMARISE INFORMATION FROM DIFFERENT SOURCES',summary:'Combine reviews, opinions and other sources into a clear summary.',formulas:['From what X says, …','According to X, …','Long story short, …','It’s a matter/question of whether/how much/when …','All in all, …','Taking everything into account, …','In the end, …','Just because …, it doesn’t mean …','It all comes down to …','The (only) thing is (that) …'],examples:['According to the reviews, the battery life is excellent.','From what Sam says, the commuter bike is probably the best option.','Long story short, both products have advantages.','All in all, the cheaper model offers better value.','Taking everything into account, I’d choose the first one.','Just because something is cheaper, it doesn’t mean it’s worse.','It all comes down to how much you want to spend.','The only thing is that the service is a bit slow.'],tips:['Use a comma after opening phrases such as According to…, All in all…, In the end….','After whether/how much/when, use normal statement word order, not question order.','A good summary separates source → overall view → final decision.'],mistakes:['✗ From what says the review… → ✓ From what the review says…','✗ It depends on how much does it cost. → ✓ …how much it costs.','✗ Long short story… → ✓ Long story short…'],vocab:['decent','good value','suitable','reasonable','solid','stable','excellent choice','pleasant surprise','not a bad buy','nothing special']},
+{code:'5D',icon:'🧰',title:'I do it myself',topic:'CAUSATIVE HAVE / GET & REFLEXIVE PRONOUNS',summary:'Say that someone else does a service for you, or emphasise doing something yourself.',formulas:['have + object + past participle','get + object + past participle','get + somebody + to + infinitive','myself / yourself / himself / herself / itself / ourselves / yourselves / themselves'],examples:['I have my hair cut every six weeks.','We’re having our apartment painted.','I got my computer fixed.','You need to get your eyesight checked.','I got a friend to take me to the airport.','We need to get someone to fix the gate.','I made this necklace myself.','Did you organise the wedding yourselves?'],tips:['Causative have/get means another person performs the service.','Get is common in informal speaking and can emphasise difficulty arranging the service.','Compare: I repaired my bike = I did it; I had my bike repaired = someone else did it.'],mistakes:['✗ I have cut my hair every month (if a hairdresser does it) → ✓ I have my hair cut every month.','✗ We’ll get Mike make copies. → ✓ We’ll get Mike to make copies.','✗ Sharon got myself to clean her car. → ✓ Sharon got me to clean her car.'],vocab:['have something repaired','get something fixed','get someone to help','myself','yourself','himself','herself','itself','ourselves','yourselves','themselves']}
+]},
 6:{title:'Unit 6 · Places',subtitle:'Cities, journeys, transport and adapting to new situations',accent:'#5b7cfa',lessons:[
 {code:'6A',icon:'🏙️',title:'In the city',topic:'SO & SUCH',summary:'Emphasise qualities and nouns; describe results with that.',formulas:['so + adjective/adverb','so + much/many + noun','such + uncountable/plural noun','such a/an + adjective + singular noun','so/such … that + result'],examples:['The neighbourhood is so peaceful.','She explained it so clearly.','There are so many cafés here.','We had such fun.','It is such a beautiful city.','It was so crowded that we left early.','Buenos Aires has such lively streets at night.','The museum was so interesting that we stayed for hours.'],tips:['Look for the noun: adjective only → SO; noun phrase → SUCH.','With singular countable nouns, use such a/an.','With many/much, use SO: so many people, so much traffic.'],mistakes:['✗ such beautiful → ✓ so beautiful','✗ so a nice place → ✓ such a nice place','✗ such surprised → ✓ so surprised','✗ so good idea → ✓ such a good idea'],vocab:['historic','high-rise','run-down','lively','peaceful','wealthy','tourist spot','architecture','atmosphere']},
 {code:'6B',icon:'🧭',title:'Great journeys',topic:'BE / GET USED TO',summary:'Distinguish a state, a process of adaptation, and a past habit.',formulas:['be used to + noun/-ing = estar acostumbrado','get used to + noun/-ing = acostumbrarse','used to + infinitive = solía'],examples:["I'm used to working from home.","I'm getting used to speaking English.","You'll get used to the accent.","I used to live in Venezuela.","I didn't use to enjoy long flights.","At first I wasn't used to the cold.","After a few months, I got used to living here.","We used to visit my grandparents every summer."],tips:['In be/get used to, TO is a preposition, so verbs take -ING.','Used to + infinitive talks about a past habit/state that changed.','Ask yourself: state now? → BE used to. Process? → GET used to. Past habit? → USED TO.'],mistakes:["✗ I'm used to work late → ✓ I'm used to working late","✗ I get used to live here → ✓ I get used to living here"],vocab:['tough','challenging','unpredictable','risk','safety','unfamiliar','destination','escape','travel light','break the journey','live out of a suitcase','think on your feet','get into hot water','weather the storm']},
@@ -154,24 +161,59 @@ const DATA={
 ;
 
 const FLASHCARDS=[
+
+{u:5,f:'to / in order to / so as to',b:'Purpose with the SAME subject.\nI called to complain.'},
+{u:5,f:'so that + subject + verb',b:'Purpose clause; useful when subjects differ.\nI sent the details so that you could decide.'},
+{u:5,f:'in order not to / so as not to',b:'Negative purpose.\nI wrote it down so as not to forget.'},
+{u:5,f:'a bit / slightly + comparative',b:'Small difference.\nThis one is slightly cheaper.'},
+{u:5,f:'much / a lot / far + comparative',b:'Big difference.\nThis model is much better.'},
+{u:5,f:'the more…, the better…',b:'Parallel change.\nThe more you practise, the better you become.'},
+{u:5,f:'According to…',b:'Introduce information from a source.\nAccording to the reviews, it is reliable.'},
+{u:5,f:'All in all…',b:'Give an overall summary or conclusion.'},
+{u:5,f:'It all comes down to…',b:'Focus on the key deciding factor.'},
+{u:5,f:'have + object + past participle',b:'Arrange a service.\nI have my hair cut every month.'},
+{u:5,f:'get + somebody + to + infinitive',b:'Ask/arrange for someone to do something.\nI got a friend to help me.'},
+{u:5,f:'myself / yourself / themselves',b:'Reflexive pronouns emphasise doing something without help.'},
 {u:6,f:'SO + adjective',b:'The city is so beautiful.\nUse SO before an adjective/adverb.'},{u:6,f:'SUCH A + adjective + noun',b:'It is such a beautiful city.\nUse SUCH A/AN with a singular countable noun.'},{u:6,f:'so many / so much',b:'There are so many cafés. / There is so much traffic.'},{u:6,f:'be used to + -ing',b:"I'm used to working from home.\n= estar acostumbrado"},{u:6,f:'get used to + -ing',b:"I'm getting used to speaking English.\n= acostumbrarse"},{u:6,f:'used to + infinitive',b:'I used to live in Venezuela.\n= solía'},{u:6,f:'think on your feet',b:'React quickly without time to plan.'},{u:6,f:'weather the storm',b:'Get through a difficult situation.'},{u:6,f:'break the journey',b:'Stop somewhere during a long journey.'},{u:6,f:'If I’ve got this right…',b:'Phrase for confirming information.'},{u:6,f:'I didn’t catch…',b:'Phrase for asking for clarification/repetition.'},{u:6,f:'book in advance',b:'Reserve before the date/time you need it.'},
 {u:7,f:'present simple → ?',b:'past simple in reported speech.'},{u:7,f:'will → ?',b:'would in reported speech.'},{u:7,f:'can → ?',b:'could in reported speech.'},{u:7,f:'Reported yes/no question',b:'ask + if/whether + statement word order.'},{u:7,f:'SAY vs TELL',b:'say + something | tell + person + something'},{u:7,f:'Passive formula',b:'BE + past participle'},{u:7,f:'Present perfect passive',b:'has/have been + past participle'},{u:7,f:'Such as?',b:'Short follow-up question asking for an example.'},{u:7,f:'How did you get into that?',b:'Follow-up question to keep a conversation going.'},{u:7,f:'I don’t think so',b:'Natural negative response avoiding repetition.'},{u:7,f:'I’d love to',b:'Avoids repeating the action after would like/love.'},{u:7,f:'back up',b:'Make a copy of data so it is safe.'},
 {u:8,f:'Third conditional',b:'If + past perfect, would have + past participle'},{u:8,f:'should have',b:'Regret/criticism about a past action.'},{u:8,f:'would (past)',b:'Repeated past habit, not normally a past state.'},{u:8,f:'used to',b:'Past habit OR state that changed.'},{u:8,f:'figure out',b:'Understand or solve how something works.'},{u:8,f:'break it down',b:'Divide an idea/problem into smaller parts.'},{u:8,f:'think it through',b:'Consider an idea carefully.'},{u:8,f:'follow it up',b:'Investigate or continue something further.'},{u:8,f:'Moving on to…',b:'Presentation signpost for the next point.'},{u:8,f:'To sum up…',b:'Presentation closing phrase.'},{u:8,f:'Let me get back to you on that.',b:'Useful phrase when you cannot answer a question immediately.'},{u:8,f:'The idea is to…',b:'Simple way to introduce a pitch or proposal.'}
 ];
 
 const QUIZ=[
+
+{u:5,q:'I sent the information ___ you could make a decision.',a:['to','so that','so as to'],c:1,e:'Different subjects → so that + subject + verb.'},
+{u:5,q:'I wrote it down in order ___ forget.',a:['not to','to not','not'],c:0,e:'Negative purpose: in order not to.'},
+{u:5,q:'This model is ___ cheaper than the other one.',a:['slightly','by far the','most'],c:0,e:'Slightly + comparative = a small difference.'},
+{u:5,q:'The ___ you compare prices, the better your decision.',a:['more carefully','most carefully','careful'],c:0,e:'Parallel comparative structure: the more…, the better…'},
+{u:5,q:'Which phrase introduces information from a source?',a:['According to the reviews,…','In the end,…','The only thing is…'],c:0,e:'According to X introduces a source.'},
+{u:5,q:'Choose the correct word order.',a:['It comes down to how much does it cost.','It comes down to how much it costs.','It comes down how much costs it.'],c:1,e:'After how much/when/whether, use statement word order.'},
+{u:5,q:'I ___ my hair cut every six weeks.',a:['have','am','do'],c:0,e:'Causative have = have + object + past participle.'},
+{u:5,q:'We need to get someone ___ this gate.',a:['fix','to fix','fixed'],c:1,e:'get + somebody + to + infinitive.'},
+{u:5,q:'I made this necklace ___.',a:['myself','me','mine'],c:0,e:'Reflexive pronoun = myself.'},
+{u:5,q:'Which means money returned because you are dissatisfied?',a:['fare','refund','profit'],c:1,e:'Refund = money returned to the customer.'},
 {u:6,q:'The neighbourhood is ___ peaceful.',a:['such','so','such a'],c:1,e:'SO + adjective.'},{u:6,q:'It is ___ peaceful neighbourhood.',a:['so','such','such a'],c:2,e:'Singular countable noun → such a + adjective + noun.'},{u:6,q:'There are ___ many cafés here.',a:['such','so','such a'],c:1,e:'Use SO before many/much.'},{u:6,q:'I’m used to ___ from home.',a:['work','working','worked'],c:1,e:'be used to + -ing.'},{u:6,q:'Which means “acostumbrarse”?',a:['be used to','get used to','used to'],c:1,e:'GET used to = become accustomed.'},{u:6,q:'Which means “solía”?',a:['used to + infinitive','be used to + -ing','get used to + -ing'],c:0,e:'Used to + infinitive = past habit/state.'},{u:6,q:'Which means “react quickly without time to plan”?',a:['weather the storm','think on your feet','travel light'],c:1,e:'Think on your feet.'},{u:6,q:'Choose the most polite clarification.',a:['Repeat.','Can you just say that last bit again?','You say again.'],c:1,e:'JUST softens the request.'},{u:6,q:'Which phrase means reserve before you go?',a:['break the journey','book in advance','rush hour'],c:1,e:'Book in advance.'},
 {u:7,q:'“I work here.” → She said she ___ there.',a:['works','worked','had worked'],c:1,e:'Present simple usually moves to past simple.'},{u:7,q:'“Do you work here?” → He asked me ___ I worked there.',a:['did','if','that'],c:1,e:'Yes/no reported question → if/whether.'},{u:7,q:'Choose the correct form.',a:['He said me he was tired.','He told me he was tired.','He told he was tired.'],c:1,e:'TELL needs a person: tell me/us/her…'},{u:7,q:'The report ___ yesterday.',a:['was sent','sent','was send'],c:0,e:'Passive past = was/were + past participle.'},{u:7,q:'The report has ___ been sent.',a:['already','yet','still'],c:0,e:'already normally goes between has and been.'},{u:7,q:'A short question asking for an example is:',a:['Why’s that?','Such as?','And then?'],c:1,e:'Such as? asks for examples.'},{u:7,q:'A short question asking what happened next is:',a:['And then?','Like what?','Why’s that?'],c:0,e:'And then? continues a story.'},{u:7,q:'Are you coming? — I think ___.',a:['it','so','to'],c:1,e:'think so avoids repetition.'},{u:7,q:'Which means make a safe copy of files?',a:['forward','back up','refresh'],c:1,e:'Back up = make a safe copy.'},
 {u:8,q:'If I ___ known, I would have called you.',a:['have','had','would have'],c:1,e:'Third conditional if-clause = past perfect.'},{u:8,q:'I ___ have stayed up so late.',a:['shouldn’t','wouldn’t','didn’t'],c:0,e:'shouldn’t have = past regret/criticism.'},{u:8,q:'Which is best for a past state?',a:['I would live in New York.','I used to live in New York.','I would be living in New York.'],c:1,e:'Used to can describe past states.'},{u:8,q:'We ___ always visit my grandparents in summer.',a:['would','used','were'],c:0,e:'Would + adverb + infinitive for repeated past habits.'},{u:8,q:'“Figure out” means:',a:['divide into parts','understand/solve','write on paper'],c:1,e:'Figure out = understand/solve.'},{u:8,q:'“Break it down” means:',a:['divide into smaller parts','stop completely','repeat again'],c:0,e:'Break down = divide into smaller parts.'},{u:8,q:'Best phrase to move to another presentation point:',a:['To sum up…','Moving on to my next point…','Thanks for joining me…'],c:1,e:'Moving on… signals transition.'},{u:8,q:'If you cannot answer a presentation question now:',a:['No idea.','Let me get back to you on that.','Ask someone else.'],c:1,e:'This is a professional way to defer an answer.'},{u:8,q:'The idea is ___ make practice easier.',a:['for','to','that'],c:1,e:'The idea is to + base verb.'}
 ];
 
 const FIX=[
+
+{u:5,bad:'I sent you the details to you could decide.',good:'I sent you the details so that you could decide.',why:'Different subjects require so that / in order that.'},
+{u:5,bad:'I wrote it down in order to not forget.',good:'I wrote it down in order not to forget.',why:'Put NOT before TO in this negative purpose structure.'},
+{u:5,bad:'This phone is more cheaper.',good:'This phone is cheaper.',why:'Do not use more with an -er comparative.'},
+{u:5,bad:'This is one of the best product.',good:'This is one of the best products.',why:'one of + superlative + plural noun.'},
+{u:5,bad:'It all comes down to how much does it cost.',good:'It all comes down to how much it costs.',why:'Use statement word order after how much.'},
+{u:5,bad:'We’ll get Mike make copies.',good:'We’ll get Mike to make copies.',why:'get + somebody + to + infinitive.'},
 {u:6,bad:'It is so a beautiful city.',good:'It is such a beautiful city.',why:'Use such a + adjective + singular noun.'},{u:6,bad:'The city has such beautiful.',good:'The city is so beautiful.',why:'SO + adjective.'},{u:6,bad:"I'm used to work from home.",good:"I'm used to working from home.",why:'be used to + -ing.'},{u:6,bad:'I get used to live here.',good:'I get used to living here.',why:'get used to + -ing.'},{u:6,bad:'Could you just to repeat that?',good:'Could you just repeat that?',why:'After could you, use the base verb.'},{u:6,bad:'Can just you say that again?',good:'Can you just say that again?',why:'JUST comes after the subject here.'},
 {u:7,bad:'She asked me did I work there.',good:'She asked me if I worked there.',why:'Reported yes/no question → if/whether + statement word order.'},{u:7,bad:'He said me he was tired.',good:'He told me he was tired. / He said he was tired.',why:'TELL takes a person; SAY does not.'},{u:7,bad:'The report has sent already.',good:'The report has already been sent.',why:'Present perfect passive = has/have been + past participle.'},{u:7,bad:'The app is use worldwide.',good:'The app is used worldwide.',why:'Passive = be + past participle.'},{u:7,bad:'How you know her?',good:'How do you know her?',why:'Present simple question needs do.'},{u:7,bad:'What exactly mean you?',good:'What exactly do you mean?',why:'Use normal question word order.'},
 {u:8,bad:'If I would have known, I would have helped.',good:'If I had known, I would have helped.',why:'Third conditional if-clause uses past perfect.'},{u:8,bad:'I should studied more.',good:'I should have studied more.',why:'should have + past participle.'},{u:8,bad:'If she had went, she would have seen him.',good:'If she had gone, she would have seen him.',why:'Past participle of go = gone.'},{u:8,bad:'I would live in New York when I was a child.',good:'I used to live in New York when I was a child.',why:'Use USED TO for past states.'},{u:8,bad:'Write down it.',good:'Write it down.',why:'With a pronoun, the separable phrasal verb splits.'},{u:8,bad:'Moving in to my next point…',good:'Moving on to my next point…',why:'The fixed presentation phrase is moving on to…'}
 ];
 
 const COMPARES=[
+
+{u:5,title:'TO vs SO THAT',aTitle:'TO / IN ORDER TO',bTitle:'SO THAT',a:['same subject','to + infinitive','I called to complain.'],b:['same or different subjects','so that + subject + verb','I sent it so that you could check it.']},
+{u:5,title:'SMALL vs BIG DIFFERENCE',aTitle:'SMALL',bTitle:'BIG',a:['a bit / a little / slightly','slightly cheaper'],b:['much / a lot / far','much better']},
+{u:5,title:'DO IT YOURSELF vs CAUSATIVE',aTitle:'YOU DO IT',bTitle:'SOMEONE ELSE DOES IT',a:['I repaired my bike.','I painted the room myself.'],b:['I had my bike repaired.','I had the room painted.']},
 {u:6,title:'SO vs SUCH',aTitle:'SO',bTitle:'SUCH',a:['so + adjective/adverb','so many / so much','so beautiful','so quickly'],b:['such + noun','such a/an + adjective + singular noun','such a beautiful city','such fun']},
 {u:6,title:'BE USED TO vs GET USED TO',aTitle:'BE USED TO',bTitle:'GET USED TO',a:['state: already normal','be used to + noun/-ing','I’m used to the noise.'],b:['process: becoming normal','get used to + noun/-ing','I’m getting used to the noise.']},
 {u:6,title:'USED TO vs BE USED TO',aTitle:'USED TO',bTitle:'BE USED TO',a:['past habit/state','used to + infinitive','I used to live there.'],b:['accustomed now','be used to + noun/-ing','I’m used to living here.']},
@@ -184,12 +226,42 @@ const COMPARES=[
 ];
 
 const SPEAKING=[
+
+{u:5,p:'Explain why you do something using a clause of purpose.',h:['I … to…','I … in order to…','I … so that…']},
+{u:5,p:'Compare two products or services.',h:['slightly cheaper','much better','the most useful','the more…, the better…']},
+{u:5,p:'Summarise two opinions about a product.',h:['According to…','From what … says…','All in all…','It all comes down to…']},
+{u:5,p:'Talk about a service you pay someone else to do.',h:['I have/get … done','I had … repaired','I got someone to…']},
 {u:6,p:'Tell me about something you had to get used to after moving to a new place.',h:['I had to get used to…','At first…','After a while, I got used to…']},{u:6,p:'Describe a neighbourhood you like using SO and SUCH.',h:['It is so…','It has such a…','There are so many…']},{u:6,p:'Ask for clarification about a transport ticket.',h:['If I’ve got this right…','Can you just repeat…?','So what you mean is…']},{u:6,p:'Describe a city and give one concrete example.',h:['It is famous for…','For example…','One of the best-known…']},
 {u:7,p:'Report a short conversation you had recently.',h:['She said…','He told me…','She asked me if…']},{u:7,p:'Talk about something that was done at work using the passive.',h:['The report was…','The tests were…','The issue has been…']},{u:7,p:'Keep a conversation going after someone says: “I started a new hobby.”',h:['Really?','How did you get into that?','What’s it like?']},{u:7,p:'Avoid repetition in a short dialogue.',h:['I think so.','I hope not.','I’d love to.']},
 {u:8,p:'Talk about one regret using SHOULD HAVE.',h:['I should have…','I shouldn’t have…','Next time…']},{u:8,p:'Imagine a different result in the past using the third conditional.',h:["If I'd…","I would have…","I might have…"]},{u:8,p:'Talk about a repeated childhood habit with WOULD or USED TO.',h:['When I was a child…','I would always…','I used to…']},{u:8,p:'Give a 45-second mini-presentation about something you know well.',h:['Thanks for joining me…','To begin with…','Moving on…','To sum up…']}
 ];
 
 const DEMOS=[
+
+{u:5,lesson:'5A',title:'Purpose: choose the right structure',icon:'🎯',frames:[
+ {k:'SAME SUBJECT',m:'I called to complain.',s:'One person does both actions.',p:['to + infinitive']},
+ {k:'DIFFERENT SUBJECTS',m:'I sent it so that you could check it.',s:'Use SO THAT when the subject changes.',p:['so that + subject + verb']},
+ {k:'NEGATIVE PURPOSE',m:'I wrote it down so as not to forget.',s:'NOT comes before TO.',p:['so as not to']},
+ {k:'TRY IT',m:'I emailed you ___ you could review it.',s:'Answer: SO THAT',p:['different subjects']}
+]},
+{u:5,lesson:'5B',title:'Comparisons that sound natural',icon:'📊',frames:[
+ {k:'SMALL DIFFERENCE',m:'This one is slightly cheaper.',s:'a bit / slightly + comparative',p:[]},
+ {k:'BIG DIFFERENCE',m:'This one is much better.',s:'much / a lot / far + comparative',p:[]},
+ {k:'PARALLEL CHANGE',m:'The more you practise, the better you become.',s:'the + comparative, the + comparative',p:[]},
+ {k:'SUPERLATIVE',m:'It is one of the best options.',s:'one of + superlative + plural noun',p:[]}
+]},
+{u:5,lesson:'5C',title:'Summarise before you decide',icon:'🧾',frames:[
+ {k:'SOURCE',m:'According to the reviews, it is reliable.',s:'Say where the information comes from.',p:[]},
+ {k:'SUMMARY',m:'All in all, both models are good.',s:'Give the overall picture.',p:[]},
+ {k:'KEY FACTOR',m:'It all comes down to the price.',s:'Focus on the deciding point.',p:[]},
+ {k:'DECISION',m:'Taking everything into account, I’d choose the first one.',s:'Finish with a conclusion.',p:[]}
+]},
+{u:5,lesson:'5D',title:'Did you do it yourself?',icon:'🧰',frames:[
+ {k:'YOU DO IT',m:'I repaired my bike.',s:'You did the work yourself.',p:[]},
+ {k:'SERVICE',m:'I had my bike repaired.',s:'Someone else did the work.',p:['have + object + pp']},
+ {k:'INFORMAL',m:'I got my computer fixed.',s:'GET is common in speaking.',p:['get + object + pp']},
+ {k:'PERSON',m:'I got a friend to help me.',s:'get + somebody + to + infinitive',p:[]}
+]},
 {u:6,lesson:'6A',title:'SO vs SUCH in 25 seconds',icon:'✨',frames:[
  {k:'STEP 1',m:'SO + adjective',s:'The city is so beautiful.',p:['adjective only → SO']},
  {k:'STEP 2',m:'SUCH A + noun phrase',s:'It is such a beautiful city.',p:['noun present → SUCH A']},
@@ -243,7 +315,7 @@ const DEMOS=[
 ]}
 ];
 
-let state={unit:6,mode:'learn',lesson:null,flashIndex:0,quiz:null,fixIndex:0,speakingIndex:0,search:'',demoIndex:0,demoFrame:0,demoPlaying:false,session:0,timer:null,speakSeconds:45};
+let state={unit:5,mode:'learn',lesson:null,flashIndex:0,quiz:null,fixIndex:0,speakingIndex:0,search:'',demoIndex:0,demoFrame:0,demoPlaying:false,session:0,timer:null,speakSeconds:45};
 const main=document.getElementById('main');
 
 function bump(n=1){state.session+=n;const count=document.getElementById('sessionCount');const bar=document.getElementById('sessionBar');if(count)count.textContent=state.session;if(bar)bar.style.width=Math.min(100,state.session*5)+'%';}
@@ -297,7 +369,7 @@ function stopDemo(){state.demoPlaying=false;if(state.timer){clearInterval(state.
 function searchView(){const q=state.search.toLowerCase().trim();const hits=[];Object.values(DATA).forEach(u=>u.lessons.forEach(l=>{const blob=[l.code,l.title,l.topic,l.summary,...l.formulas,...l.examples,...l.tips,...l.mistakes,...l.vocab].join(' ').toLowerCase();if(blob.includes(q))hits.push({u:Number(l.code[0]),l})}));return `<section class="hero"><span class="eyebrow">Search</span><h2>Results for “${state.search}”</h2><p>Search across grammar, examples, tips and vocabulary.</p></section><div class="search-results" id="activeContent">${hits.length?hits.map(h=>`<section class="panel result" onclick="goToLesson('${h.l.code}')"><strong>${h.l.code} · ${h.l.title}</strong><div class="hint">${h.l.topic} — ${h.l.summary}</div></section>`).join(''):`<div class="panel empty">No results. Try “used to”, “passive”, “such”, “presentation”…</div>`}</div>`}
 function goToLesson(code){state.unit=Number(code[0]);state.mode='learn';state.lesson=code;state.search='';document.getElementById('searchInput').value='';updateUI();transitionRender({scroll:true,target:'#activeContent'})}
 function randomPractice(){const modes=['videos','flashcards','quiz','fix','compare','speaking'];state.mode=modes[Math.floor(Math.random()*modes.length)];if(state.mode==='quiz')newQuiz();if(state.mode==='videos'){state.demoIndex=0;state.demoFrame=0}updateUI();transitionRender({scroll:true,target:'#modeHeader'})}
-function renderNow(){stopDemoIfLeaving();let html='';if(state.search)html=searchView();else if(state.mode==='learn')html=state.lesson?lessonView():lessonList();else if(state.mode==='videos')html=(state.demoIndex===-1?demoList():videoMode());else if(state.mode==='flashcards')html=flashcards();else if(state.mode==='quiz')html=quiz();else if(state.mode==='fix')html=fixMode();else if(state.mode==='compare')html=compare();else if(state.mode==='speaking')html=speaking();main.innerHTML=`<div class="view">${html}<div class="footer-note">Study companion based on Speakout B1+ Units 6–8. Interactive micro-lessons · V6.</div></div>`;updateUI();}
+function renderNow(){stopDemoIfLeaving();let html='';if(state.search)html=searchView();else if(state.mode==='learn')html=state.lesson?lessonView():lessonList();else if(state.mode==='videos')html=(state.demoIndex===-1?demoList():videoMode());else if(state.mode==='flashcards')html=flashcards();else if(state.mode==='quiz')html=quiz();else if(state.mode==='fix')html=fixMode();else if(state.mode==='compare')html=compare();else if(state.mode==='speaking')html=speaking();main.innerHTML=`<div class="view">${html}<div class="footer-note">Study companion based on Speakout B1+ Units 5–8. Interactive micro-lessons · V6.</div></div>`;updateUI();}
 function stopDemoIfLeaving(){if(state.mode!=='videos'&&state.demoPlaying)stopDemo()}
 function transitionRender(opts={}){renderNow();if(opts.scroll){requestAnimationFrame(()=>requestAnimationFrame(()=>smartScroll(opts.target||'#activeContent',opts.behavior||'smooth')))}}
 
