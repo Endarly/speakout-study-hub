@@ -4,7 +4,7 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <meta name="theme-color" content="#7c3aed" />
-<title>Speakout Study Hub · B1+ Units 6–8 · V6</title>
+<title>Speakout Study Hub · B1+ Units 6–8 · V7</title>
 <style>
 :root{
   --bg:#f5f7fb;--panel:rgba(255,255,255,.78);--solid:#fff;--text:#142033;--muted:#687287;--line:rgba(20,32,51,.09);
@@ -299,7 +299,7 @@ function goToLesson(code){state.unit=Number(code[0]);state.mode='learn';state.le
 function randomPractice(){const modes=['videos','flashcards','quiz','fix','compare','speaking'];state.mode=modes[Math.floor(Math.random()*modes.length)];if(state.mode==='quiz')newQuiz();if(state.mode==='videos'){state.demoIndex=0;state.demoFrame=0}updateUI();transitionRender({scroll:true,target:'#modeHeader'})}
 function renderNow(){stopDemoIfLeaving();let html='';if(state.search)html=searchView();else if(state.mode==='learn')html=state.lesson?lessonView():lessonList();else if(state.mode==='videos')html=(state.demoIndex===-1?demoList():videoMode());else if(state.mode==='flashcards')html=flashcards();else if(state.mode==='quiz')html=quiz();else if(state.mode==='fix')html=fixMode();else if(state.mode==='compare')html=compare();else if(state.mode==='speaking')html=speaking();main.innerHTML=`<div class="view">${html}<div class="footer-note">Study companion based on Speakout B1+ Units 6–8. Interactive micro-lessons · V6.</div></div>`;updateUI();}
 function stopDemoIfLeaving(){if(state.mode!=='videos'&&state.demoPlaying)stopDemo()}
-function transitionRender(opts={}){const render=()=>renderNow();if(document.startViewTransition){document.startViewTransition(render)}else render();if(opts.scroll)smartScroll(opts.target||'#activeContent',opts.behavior||'smooth')}
+function transitionRender(opts={}){renderNow();if(opts.scroll){requestAnimationFrame(()=>requestAnimationFrame(()=>smartScroll(opts.target||'#activeContent',opts.behavior||'smooth')))}}
 
 // Initial demo list behavior
 state.demoIndex=-1;
